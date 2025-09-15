@@ -3,6 +3,12 @@
 # dependencies
 node_modules/
 
+# Cursor
+.cursor/
+
+# VS Code
+.vscode/
+
 # Expo
 .expo/
 dist/
